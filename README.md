@@ -1,6 +1,6 @@
 # ym. — Yenugadati Manish
 
-Personal portfolio of **Yenugadati Manish**, B.Tech Computer Science student at MIT Manipal, becoming an ML engineer.
+Personal portfolio of **Yenugadati Manish**, B.Tech Computer Science student at MIT Manipal, becoming an SDE with AI skills.
 
 **Live:** https://yenugadati-manish.vercel.app
 
