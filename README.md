@@ -26,11 +26,7 @@ Plain HTML, CSS and JavaScript — no framework, no build step.
 
 Respects `prefers-reduced-motion`, works with keyboard only, and stays readable without JavaScript.
 
-## Run it locally
 
-```bash
-python serve.py          # http://localhost:5179
-```
 
 `serve.py` is Python's built-in static server plus `Accept-Ranges`, so the audio player can seek.
 
